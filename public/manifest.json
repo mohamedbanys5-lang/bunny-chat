@@ -1,0 +1,26 @@
+{
+  "name": "BUNNY — محادثات فورية",
+  "short_name": "BUNNY",
+  "description": "تطبيق محادثة عصري بالوقت الفعلي مع رسائل وصور وصوتيات وحالات ومكالمات",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0b1110",
+  "theme_color": "#0ea57a",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
