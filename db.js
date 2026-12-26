@@ -3,8 +3,7 @@ const fs = require('node:fs');
 const crypto = require('node:crypto');
 const { DatabaseSync } = require('node:sqlite');
 
-const DATA_DIR = path.join(__dirname, 'data');
-fs.mkdirSync(DATA_DIR, { recursive: true });
+const DATA_DIR = /'tmp'
 
 const DB_PATH = path.join(DATA_DIR, 'bunny.db');
 const SECRET_PATH = path.join(DATA_DIR, '.secret');
